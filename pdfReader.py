@@ -3,6 +3,8 @@ import pdfplumber
 import re
 from pyspark.sql import SparkSession
 
+#this code for reading pdf file and converting into spark dataframe
+
 
 
 
