@@ -1,4 +1,3 @@
-%pip install pdfplumber
 import pdfplumber
 import re
 from pyspark.sql import SparkSession
